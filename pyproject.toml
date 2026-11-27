@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-cross-check"
+version = "0.1.0"
+description = "Get an independent model's review of diffs, plans, and invariants over stdio MCP."
+requires-python = ">=3.10"
+readme = "README.md"
+authors = [{ name = "Daniel Romero" }]
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["mcp", "claude-code", "model-context-protocol", "code-review", "ai-agents"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+mcp-cross-check = "mcp_cross_check.server:main"
+
+[project.urls]
+Homepage = "https://github.com/multisystemalaga/mcp-cross-check"
+Issues = "https://github.com/multisystemalaga/mcp-cross-check/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
